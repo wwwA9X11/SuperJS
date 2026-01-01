@@ -1,4 +1,4 @@
-🚀 SuperJS
+[🚀 SuperJS
 
 Ultra-light, intelligent JavaScript framework — built for speed and clarity.
 
@@ -60,3 +60,28 @@ Designed for modern developer tools
 Works beautifully with VSCode, Cursor, Windsurf, Claude Code, and any AI/IDE.
 
 🛠 Installation
+# Create a new SuperJS project
+npx create-superjs@latest my-app
+
+# Or clone the starter
+git clone https://github.com/wwwA9X11/SuperJS.git my-app
+cd my-app
+npm install
+# Development mode (hot reload + live dashboard)
+npm run dev
+
+# Build for production
+npm run build
+
+# Build lightweight desktop app (~80–100 MB with NW.js)
+npm run build:desktop
+🔮 Alternative Libraries
+Elect — Ultra-fast React alternative powering the dashboard and UI components
+Schy language integration — Run your custom language internally for templates and logic
+Enhanced PWA support (offline caching, installability)
+
+📝 License
+MIT © wwwA9X11
+
+SuperJS — Write less config, see more of your code.
+Start building smarter today. 🚀
